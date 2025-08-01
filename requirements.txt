@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+torch>=2.0
+torchvision
+facenet-pytorch
+ultralytics
+opencv-python
+python-multipart
